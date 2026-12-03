@@ -10,7 +10,7 @@ The priority is:
 
 **System design > architecture > concurrency > reliability > correctness > clean/simple code > features.**
 
-Do not over-engineer individual classes. Keep implementation simple while making the **system architecture strong, explicit, and defensible**.
+Do not over-engineer individual classes. Keep implementation simple while making the **system architecture strong, explicit, and defensible**..
 
 The project should be easy to explain in a backend/system-design interview.
 
