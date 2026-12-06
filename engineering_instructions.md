@@ -12,7 +12,7 @@ The priority is:
 
 Do not over-engineer individual classes. Keep implementation simple while making the **system architecture strong, explicit, and defensible**..
 
-The project should be easy to explain in a backend/system-design interview.
+The project should be easy to explain in a backend/system-design interview..
 
 ---
 
